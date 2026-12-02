@@ -1,0 +1,35 @@
+config/packages/framework.yaml
+  h_a1c258d8beeba3 1,8
+  h_a1c258d8beeba3 7
+.gitignore
+  h_a1c258d8beeba3 6-8
+deploy.php
+  h_a1c258d8beeba3 50
+.symfony.local.yaml
+  h_a1c258d8beeba3 1-12
+AGENTS.md
+  h_a1c258d8beeba3 3-125
+config/packages/cache.yaml
+  h_a1c258d8beeba3 1-4,6-8,10-12,14-15,17-19
+config/packages/csrf_protection.yaml
+  h_a1c258d8beeba3 1-8
+config/reference.php
+  h_a1c258d8beeba3 1-1258
+config/routes/framework.yaml
+  h_a1c258d8beeba3 1
+config/schema.json
+  h_a1c258d8beeba3 1-7008
+symfony.lock
+  h_a1c258d8beeba3 296,300-301,305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7a4df2cb4d54346ebe08b9fa37d43671bf3c4f2c",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
