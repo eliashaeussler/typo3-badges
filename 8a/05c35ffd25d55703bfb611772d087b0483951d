@@ -1,0 +1,18 @@
+build/tests/phpunit.xml
+  h_a1c258d8beeba3 36-39
+config/schema.json
+  h_a1c258d8beeba3 2-7007
+symfony.lock
+  h_a1c258d8beeba3 333,337-338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a05c35ffd25d55703bfb611772d087b0483951d",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
