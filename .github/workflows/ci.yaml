@@ -14,7 +14,7 @@ permissions:
 jobs:
   prepare:
     name: 'Prepare workflow'
-    uses: eliashaeussler/gha/.github/workflows/preparation.yaml@7e16bdf568d9d36b2b0f89631a67e742d6daf44a # 1.1.32
+    uses: eliashaeussler/gha/.github/workflows/preparation.yaml@c70b5f018a155ba7c842a0e36bd1c7fb63a22e5d # 1.1.33
 
   checks:
     name: 'Checks'
@@ -26,8 +26,9 @@ jobs:
       contents: read
       security-events: write
 
-    uses: eliashaeussler/gha/.github/workflows/checks.yaml@7e16bdf568d9d36b2b0f89631a67e742d6daf44a # 1.1.32
+    uses: eliashaeussler/gha/.github/workflows/checks.yaml@c70b5f018a155ba7c842a0e36bd1c7fb63a22e5d # 1.1.33
     with:
+      php-version: 8.5
       npm: true
 
   devsecops:
@@ -42,7 +43,7 @@ jobs:
     secrets:
       DEVGUARD_TOKEN: ${{ secrets.DEVGUARD_TOKEN }}
 
-    uses: eliashaeussler/gha/.github/workflows/devsecops.yaml@7e16bdf568d9d36b2b0f89631a67e742d6daf44a # 1.1.32
+    uses: eliashaeussler/gha/.github/workflows/devsecops.yaml@c70b5f018a155ba7c842a0e36bd1c7fb63a22e5d # 1.1.33
     with:
       devguard-asset-name: elias-haeussler/projects/typo3-badges/assets/typo3-badges
 
@@ -52,6 +53,7 @@ jobs:
     needs: [prepare]
     if: ${{ needs.prepare.outputs.continue == 'true' }}
 
-    uses: eliashaeussler/gha/.github/workflows/composer-test-coverage.yaml@7e16bdf568d9d36b2b0f89631a67e742d6daf44a # 1.1.32
+    uses: eliashaeussler/gha/.github/workflows/composer-test-coverage.yaml@c70b5f018a155ba7c842a0e36bd1c7fb63a22e5d # 1.1.33
     with:
+      php-version: 8.5
       build-command: 'build'
