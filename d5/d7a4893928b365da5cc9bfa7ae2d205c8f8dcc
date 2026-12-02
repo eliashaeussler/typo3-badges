@@ -1,0 +1,16 @@
+composer.json
+  h_a1c258d8beeba3 44
+composer.lock
+  h_a1c258d8beeba3 7,5213,5217,5221-5222,5277,5289-5290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5d7a4893928b365da5cc9bfa7ae2d205c8f8dcc",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
