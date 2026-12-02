@@ -1,0 +1,18 @@
+config/packages/security.yaml
+  h_a1c258d8beeba3 1
+config/routes/security.yaml
+  h_a1c258d8beeba3 1-4
+symfony.lock
+  h_a1c258d8beeba3 381,385-386
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6067df3fb34aa2a12a863b067f6ad16445f6f85f",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
