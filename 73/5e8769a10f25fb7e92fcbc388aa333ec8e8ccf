@@ -1,0 +1,16 @@
+config/packages/routing.yaml
+  h_a1c258d8beeba3 1-5
+symfony.lock
+  h_a1c258d8beeba3 365,369-370
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "735e8769a10f25fb7e92fcbc388aa333ec8e8ccf",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
