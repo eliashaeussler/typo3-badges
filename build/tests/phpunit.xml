@@ -33,6 +33,10 @@
         <deprecationTrigger>
             <function>trigger_deprecation</function>
         </deprecationTrigger>
+
+        <issueTriggerResolvers>
+            <issueTriggerResolver className="Symfony\Bridge\PhpUnit\DebugClassLoaderIssueTriggerResolver" />
+        </issueTriggerResolvers>
     </source>
 
     <coverage>

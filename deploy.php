@@ -47,6 +47,7 @@ set('rsync', [
         '/.gitattributes',
         '/.gitignore',
         '/.stylelintrc.json',
+        '/.symfony.local.yaml',
         '/AGENTS.md',
         '/CLAUDE.md',
         '/CODEOWNERS',
