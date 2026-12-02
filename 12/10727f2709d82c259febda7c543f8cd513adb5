@@ -1,0 +1,16 @@
+config/packages/twig.yaml
+  h_a1c258d8beeba3 1
+symfony.lock
+  h_a1c258d8beeba3 421,425-426
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1210727f2709d82c259febda7c543f8cd513adb5",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
