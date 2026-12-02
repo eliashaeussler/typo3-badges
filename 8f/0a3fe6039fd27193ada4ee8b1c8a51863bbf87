@@ -1,0 +1,14 @@
+config/schema.json
+  h_a1c258d8beeba3 2-7007
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8f0a3fe6039fd27193ada4ee8b1c8a51863bbf87",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
