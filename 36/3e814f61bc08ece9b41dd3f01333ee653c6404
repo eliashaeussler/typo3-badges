@@ -1,0 +1,18 @@
+config/packages/web_profiler.yaml
+  h_a1c258d8beeba3 1,7-10
+config/routes/web_profiler.yaml
+  h_a1c258d8beeba3 1
+symfony.lock
+  h_a1c258d8beeba3 440,444-445
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "363e814f61bc08ece9b41dd3f01333ee653c6404",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
